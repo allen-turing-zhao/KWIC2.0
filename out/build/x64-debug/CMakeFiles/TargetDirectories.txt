@@ -1,0 +1,5 @@
+D:/KWIC2/out/build/x64-debug/CMakeFiles/edit_cache.dir
+D:/KWIC2/out/build/x64-debug/CMakeFiles/rebuild_cache.dir
+D:/KWIC2/out/build/x64-debug/KWIC2/CMakeFiles/KWIC2.dir
+D:/KWIC2/out/build/x64-debug/KWIC2/CMakeFiles/edit_cache.dir
+D:/KWIC2/out/build/x64-debug/KWIC2/CMakeFiles/rebuild_cache.dir
